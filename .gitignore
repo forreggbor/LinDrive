@@ -1,0 +1,8 @@
+# Internal planning docs (specs, plans) — not part of the public repo
+/docs/
+
+# JetBrains IDEs (PHPStorm, GoLand, etc.)
+.idea/
+*.iml
+*.iws
+*.ipr
